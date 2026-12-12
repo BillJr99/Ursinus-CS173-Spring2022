@@ -17,12 +17,12 @@ info:
         - First sketch out a solution on paper, and implement it on paper with pseudocode.
         - Implement your solution!
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/JavaFirstExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (the embedded Repl.it example is no longer available)  
 
   additional_reading:
     - link: https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/FRQstringScrambleA.html
       title: Sample String Array Free Response Question
-    - link: https://www.learnwithtrace.com/problems/c327d9e/code
+    - Trace problem (link no longer available)
       title: Trace Coding Environment for DNA Manipulation Practice Problem
     - link: ../../../files/activity-stringworkshop/StringIterationWorkshopWorksheet.pdf
       title: String Iteration Worksheet

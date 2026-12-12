@@ -19,7 +19,7 @@ info:
   course_end_date: "2022/05/05"
   course_description: "Introduction to the field of computer science. Topics include: methods for computational problem solving, algorithm development techniques, processes for development of new technologies, and programming projects of increasing complexity in a high-level language with emphasis on good programming style. The course also includes exposure to advanced topics in computer science such as graphics, human-computer interaction, and software engineering. Recommended for students in mathematics; business and economics; and the natural sciences. No prior computer programming experience is assumed. Offered every semester. Three hours of lecture and one hour of laboratory per week."
   welcome_message: "Welcome to CS173!  In this course, we will explore together the ways in which computing positively affects our lives and helps us to understand and to interact with the world around us.  We will learn to automate powerful functionality through the use of programming fundamentals.  We will connect these fundamentals to underlying theory of Mathematics and Computer Science, and learn to apply that theory for good."
-  issspecifictutoring: https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/
+  issspecifictutoring: https://web.archive.org/web/20220517164212/https://ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/
   class_meets_days:
     isM: true
     isT: true
@@ -93,7 +93,7 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Nicoguaro / CC BY (https://creativecommons.org/licenses/by/4.0)" href="https://commons.wikimedia.org/wiki/File:Iris_dataset_scatterplot.svg"><img width="100%" style="display:block;"  alt="Iris dataset scatterplot" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Iris_dataset_scatterplot.svg/512px-Iris_dataset_scatterplot.svg.png"></a>
+            <a title="Nicoguaro / CC BY (https://creativecommons.org/licenses/by/4.0)" href="https://commons.wikimedia.org/wiki/File:Iris_dataset_scatterplot.svg"><img width="100%" style="display:block;"  alt="Iris dataset scatterplot" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Iris_dataset_scatterplot.svg/1280px-Iris_dataset_scatterplot.svg.png"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
             <img width="100%" style="display:block;" alt="TAP Class Diagram" src="https://www.billmongan.com/files/media/software-clusternav/clusternav.jpg">
@@ -872,7 +872,7 @@ schedule:
   - rtitle: "Sorting Module"
     rlink: "Modules/Sorting/Module"    
   - rtitle: "Interactive Demo of Insertion Sort"
-    rlink: "https://mhyfritz.com/blog/2014/09/22/interactive-insertion-sort/"    
+    rlink: "https://web.archive.org/web/20191118190346/https://mhyfritz.com/blog/2014/09/22/interactive-insertion-sort/"    
   - rtitle: "Runestone Ch. 7.5 and 7.6 - Search Algorithms and Sorting Algorithms"
     rlink: false
   deliverables:

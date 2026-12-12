@@ -18,7 +18,7 @@ info:
         - First sketch out a solution on paper, and implement it on paper with pseudocode.
         - Implement your solution!
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/NumberCubeTemplate?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe> 
+        (the embedded Repl.it example is no longer available) 
         
     - title: "Sample 2D Array Free Response Question"
       model: |
@@ -29,7 +29,7 @@ info:
         - First sketch out a solution on paper, and implement it on paper with pseudocode.
         - Implement your solution!
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/RouteCipherTemplate?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (the embedded Repl.it example is no longer available)  
     - title: "Pentago"
       model: |
         <iframe src="https://en.wikipedia.org/wiki/Pentago" width="100%" height="700" scrolling="yes"></iframe>
@@ -38,7 +38,7 @@ info:
       questions:
         - "Write a function that takes in a 9x9 array, an x and y position, a color (which can be a number) a rotation quadrant, and a rotation direction (which can be a positive or negative <code>1</code>).  Insert the color value into the x and y position on the array, and rotate the specified 3x3 quadrant in the given direction (clockwise or counterclockwise).  Return the resulting array."
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/RouteCipherTemplate?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (the embedded Repl.it example is no longer available)  
 
   additional_reading:
     - link: https://runestone.academy/ns/books/published/apcsareview/Array2dBasics/routeCipherA.html
