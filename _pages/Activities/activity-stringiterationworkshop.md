@@ -22,7 +22,7 @@ info:
   additional_reading:
     - link: https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/FRQstringScrambleA.html
       title: Sample String Array Free Response Question
-    - Trace problem (link no longer available)
+    - Trace problem
       title: Trace Coding Environment for DNA Manipulation Practice Problem
     - link: ../../../files/activity-stringworkshop/StringIterationWorkshopWorksheet.pdf
       title: String Iteration Worksheet

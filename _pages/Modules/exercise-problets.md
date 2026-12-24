@@ -12,7 +12,7 @@ info:
     
 ---
 
-In this exercise, you will use Problets (link no longer available) to practice each programming concept we learn in class. 
+In this exercise, you will use Problets to practice each programming concept we learn in class. 
 
 ## Installing Open Web Start
 
@@ -20,7 +20,7 @@ You can install this program from [openwebstart.com](https://openwebstart.com/),
 
 ## Run Problets and Epplets
 
-To use Problets, right click and choose "Save As" (or "Save Link As" on some computers) to download this application (link no longer available).  If you receive a warning from your browser, you can select the "Keep" option (or "Download Anyway") to download the file.  
+To use Problets, right click and choose "Save As" (or "Save Link As" on some computers) to download this application.  If you receive a warning from your browser, you can select the "Keep" option (or "Download Anyway") to download the file.  
 
 Right click on the `ursinus.jnlp` file in your `Downloads` directory, and choose `Open With`.  Select "OpenWebStart" from the list of applications (if it is a folder, click on it, and select "OpenWebStart" inside of that).  Check the box that says "Always" to run this by default.  This way, you can simply double click on the `ursinus.jnlp` file next time.
 
@@ -32,7 +32,7 @@ If your program doesn't open due to a permissions error, you click on your Setti
 
 ### Additional Security Settings
 
-Additionally, you can click Settings again, go to "Java" in the control panel, and the "Security" tab.  Click "Add" to add a site to your exception list, and enter the Problets address in the box (link no longer available) that appears.  You can click "OK" or "Continue" to any confirmation dialogs that appear.  See this [article](https://java.com/en/download/help/mac_controlpanel.html) for details.
+Additionally, you can click Settings again, go to "Java" in the control panel, and the "Security" tab.  Click "Add" to add a site to your exception list, and enter the Problets address in the box that appears.  You can click "OK" or "Continue" to any confirmation dialogs that appear.  See this [article](https://java.com/en/download/help/mac_controlpanel.html) for details.
 
 If you don't see a "Java" option under your System Preferences, you can install a different version of Java, called the [Java Runtime Environment](https://www.java.com/en/download/manual.jsp) which should allow you to change this setting.  Choose, download, and install the right one for your operating sytem (likely the Mac).  If you see Java in your System Preferences above, there's no need to do this, and you're all set!
 
